@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Light default base to match Tailwind UI */
+html, body, #root {
+  height: 100%;
+}
+body {
+  background-color: #f3f4f6; /* gray-100 */
+  color: #111827; /* gray-900 */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
